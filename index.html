@@ -1,0 +1,1315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Philkay Branding | One-Stop Branding Solutions — Johannesburg</title>
+<meta name="description" content="Philkay Branding — Johannesburg's one-stop shop for T-shirt printing, corporate gifts, promotional items and branded merchandise. Stand out. Get noticed.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --red:#CC1818;--red-dark:#A01212;--red-light:#E02020;
+  --gold:#C9A84C;--black:#0D0D0D;
+  --s1:#141414;--s2:#1A1A1A;--s3:#222222;
+  --white:#FFFFFF;--muted:#9CA3AF;--dim:#6B7280;
+  --border:rgba(255,255,255,0.07);
+  --red-glow:rgba(204,24,24,0.25);
+  --fh:'Montserrat',sans-serif;--fb:'Inter',sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--fb);background:var(--black);color:var(--white);overflow-x:hidden;line-height:1.6}
+h1,h2,h3,h4,h5{font-family:var(--fh);font-weight:800;line-height:1.1}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+button{cursor:pointer;font-family:var(--fh)}
+
+/* SCROLL PROGRESS */
+#sp{position:fixed;top:0;left:0;height:3px;background:var(--red);z-index:9999;width:0;transition:width .1s}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:1000;padding:22px 6%;display:flex;align-items:center;justify-content:space-between;transition:all .35s}
+nav.scrolled{background:rgba(13,13,13,.96);backdrop-filter:blur(12px);padding:14px 6%;border-bottom:1px solid var(--border)}
+.nav-logo{display:flex;align-items:center;gap:12px}
+.nav-logo-svg{width:42px;height:42px;flex-shrink:0}
+.nav-logo-text{font-family:var(--fh);font-weight:900;font-size:1.15rem;letter-spacing:.5px}
+.nav-logo-text em{color:var(--red);font-style:normal}
+.nav-links{display:flex;gap:32px;list-style:none}
+.nav-links a{font-family:var(--fh);font-size:.85rem;font-weight:600;letter-spacing:.5px;color:rgba(255,255,255,.75);transition:color .2s}
+.nav-links a:hover{color:var(--red)}
+.nav-cta{background:var(--red);color:#fff;padding:10px 26px;border-radius:3px;font-family:var(--fh);font-weight:700;font-size:.82rem;letter-spacing:1.2px;text-transform:uppercase;transition:all .2s}
+.nav-cta:hover{background:var(--red-dark);transform:translateY(-1px)}
+.hamburger{display:none;flex-direction:column;gap:5px;background:none;border:none;padding:4px}
+.hamburger span{display:block;width:24px;height:2px;background:#fff;transition:all .3s;border-radius:2px}
+
+/* MOBILE NAV */
+.mob-nav{display:none;position:fixed;inset:0;z-index:998;background:var(--black);flex-direction:column;align-items:center;justify-content:center;gap:36px}
+.mob-nav.open{display:flex}
+.mob-nav a{font-family:var(--fh);font-size:2rem;font-weight:900;color:#fff;letter-spacing:-1px;transition:color .2s}
+.mob-nav a:hover{color:var(--red)}
+.mob-close{position:absolute;top:22px;right:6%;background:none;border:none;color:#fff;font-size:2rem;line-height:1}
+
+/* HERO */
+.hero{min-height:100dvh;position:relative;display:flex;align-items:center;overflow:hidden}
+#hero-canvas{position:absolute;inset:0;width:100%;height:100%}
+.hero-overlay{position:absolute;inset:0;background:radial-gradient(ellipse 70% 80% at 75% 50%,rgba(204,24,24,.1) 0%,transparent 70%),radial-gradient(ellipse 50% 60% at 10% 90%,rgba(204,24,24,.06) 0%,transparent 60%)}
+.hero-content{position:relative;z-index:2;padding:0 6%;max-width:820px}
+.hero-badge{display:inline-flex;align-items:center;gap:10px;background:rgba(204,24,24,.12);border:1px solid rgba(204,24,24,.35);color:var(--red);padding:6px 18px 6px 12px;border-radius:100px;font-family:var(--fh);font-size:.75rem;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:28px}
+.pulse-dot{width:8px;height:8px;background:var(--red);border-radius:50%;animation:pdot 1.4s ease-in-out infinite}
+@keyframes pdot{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.3;transform:scale(1.4)}}
+.hero h1{font-size:clamp(2.8rem,6.5vw,6rem);letter-spacing:-2px;margin-bottom:24px;font-weight:900}
+.hero h1 .red{color:var(--red)}
+.hero h1 .outline{-webkit-text-stroke:2px #fff;color:transparent}
+.hero-sub{font-size:clamp(1rem,1.5vw,1.15rem);color:var(--muted);max-width:520px;margin-bottom:44px;line-height:1.75}
+.hero-actions{display:flex;gap:16px;flex-wrap:wrap}
+.btn-red{background:var(--red);color:#fff;padding:15px 34px;border-radius:3px;font-family:var(--fh);font-weight:700;font-size:.88rem;letter-spacing:1.2px;text-transform:uppercase;display:inline-flex;align-items:center;gap:10px;transition:all .22s;border:none}
+.btn-red:hover{background:var(--red-dark);transform:translateY(-2px);box-shadow:0 10px 30px rgba(204,24,24,.35)}
+.btn-ghost{background:transparent;color:#fff;padding:15px 34px;border-radius:3px;font-family:var(--fh);font-weight:700;font-size:.88rem;letter-spacing:1.2px;text-transform:uppercase;display:inline-flex;align-items:center;gap:10px;border:1.5px solid rgba(255,255,255,.25);transition:all .22s}
+.btn-ghost:hover{border-color:#fff;transform:translateY(-2px)}
+.hero-scroll{position:absolute;bottom:32px;left:6%;display:flex;align-items:center;gap:14px;z-index:2}
+.scroll-label{font-family:var(--fh);font-size:.72rem;letter-spacing:2.5px;text-transform:uppercase;color:var(--dim)}
+.scroll-bar{width:40px;height:1px;background:var(--dim);animation:sbar 1.6s ease-in-out infinite}
+@keyframes sbar{0%,100%{width:20px;opacity:.4}50%{width:40px;opacity:1}}
+.hero-float{position:absolute;right:6%;top:50%;transform:translateY(-50%);z-index:2;display:flex;align-items:center;justify-content:center;opacity:.85}
+@media(max-width:900px){.hero-float{display:none}}
+
+/* TRUST BAR */
+.trust{background:var(--s1);border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:22px 6%;display:flex;align-items:center;justify-content:center;gap:48px;flex-wrap:wrap}
+.trust-item{display:flex;align-items:center;gap:10px;font-family:var(--fh);font-size:.82rem;font-weight:600;color:var(--muted);letter-spacing:.3px}
+.trust-item svg{color:var(--red);flex-shrink:0}
+
+/* SECTIONS */
+.sec{padding:100px 6%}
+.sec-bg{background:var(--s1)}
+.sec-label{font-family:var(--fh);font-size:.72rem;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--red);margin-bottom:12px}
+.sec-title{font-size:clamp(1.8rem,3.5vw,3.2rem);letter-spacing:-1px;margin-bottom:18px}
+.sec-desc{color:var(--muted);font-size:1rem;max-width:560px;line-height:1.75}
+.sec-hdr{margin-bottom:64px}
+
+/* SERVICES */
+.svc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--border)}
+.svc-card{background:var(--s1);padding:40px 30px;transition:background .25s;position:relative;overflow:hidden}
+.svc-card::after{content:'';position:absolute;bottom:0;left:0;right:0;height:2px;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .35s}
+.svc-card:hover{background:var(--s2)}
+.svc-card:hover::after{transform:scaleX(1)}
+.svc-icon{width:52px;height:52px;color:var(--red);margin-bottom:22px}
+.svc-card h3{font-size:1.05rem;font-weight:700;margin-bottom:10px;letter-spacing:.2px}
+.svc-card p{color:var(--muted);font-size:.85rem;line-height:1.65}
+.svc-num{position:absolute;top:20px;right:24px;font-family:var(--fh);font-size:3rem;font-weight:900;color:rgba(255,255,255,.03);line-height:1}
+
+/* STATS */
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--border)}
+.stat-box{background:var(--black);padding:52px 32px;text-align:center}
+.stat-n{font-family:var(--fh);font-size:clamp(2.5rem,4vw,4rem);font-weight:900;line-height:1;margin-bottom:8px}
+.stat-n .suf{color:var(--red)}
+.stat-l{color:var(--muted);font-size:.85rem;font-weight:500;letter-spacing:.3px}
+
+/* PROCESS */
+.proc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:32px;position:relative}
+.proc-grid::before{content:'';position:absolute;top:52px;left:calc(12.5% + 16px);right:calc(12.5% + 16px);height:1px;background:linear-gradient(90deg,transparent,var(--red),var(--red),transparent);opacity:.25}
+.proc-step{text-align:center}
+.proc-num{width:80px;height:80px;background:var(--s2);border:1px solid var(--border);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 24px;font-family:var(--fh);font-size:1.5rem;font-weight:900;color:var(--red);position:relative;z-index:1}
+.proc-step h3{font-size:.95rem;font-weight:700;margin-bottom:8px;letter-spacing:.3px}
+.proc-step p{color:var(--muted);font-size:.83rem;line-height:1.65}
+
+/* WHY US */
+.why-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.why-features{display:flex;flex-direction:column;gap:28px}
+.why-feat{display:flex;gap:18px;align-items:flex-start}
+.why-feat-icon{width:48px;height:48px;background:rgba(204,24,24,.1);border:1px solid rgba(204,24,24,.25);border-radius:8px;display:flex;align-items:center;justify-content:center;flex-shrink:0;color:var(--red)}
+.why-feat h4{font-size:.95rem;font-weight:700;margin-bottom:4px}
+.why-feat p{color:var(--muted);font-size:.85rem;line-height:1.65}
+.why-visual{position:relative;aspect-ratio:1;display:flex;align-items:center;justify-content:center}
+
+/* PORTFOLIO */
+.port-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:3px}
+.port-item{aspect-ratio:4/3;background:var(--s2);position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.port-item-svg{width:55%;height:55%;opacity:.12;color:#fff;transition:opacity .3s}
+.port-item:hover .port-item-svg{opacity:.2}
+.port-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(13,13,13,.92) 0%,transparent 55%);opacity:0;transition:opacity .3s;display:flex;align-items:flex-end;padding:24px}
+.port-item:hover .port-overlay{opacity:1}
+.port-label h4{font-size:.88rem;font-weight:700;letter-spacing:.3px}
+.port-label span{font-size:.78rem;color:var(--red);font-weight:600}
+
+/* TESTIMONIALS */
+.testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.testi-card{background:var(--s1);border:1px solid var(--border);border-radius:8px;padding:32px;transition:border-color .25s}
+.testi-card:hover{border-color:rgba(204,24,24,.35)}
+.stars{display:flex;gap:3px;margin-bottom:16px;color:var(--gold)}
+.testi-card blockquote{font-size:.9rem;color:var(--muted);line-height:1.75;margin-bottom:24px;font-style:italic}
+.testi-author{display:flex;align-items:center;gap:12px}
+.avatar{width:44px;height:44px;background:var(--red);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--fh);font-weight:800;font-size:1rem;flex-shrink:0}
+.author-name{font-weight:700;font-size:.88rem;font-family:var(--fh)}
+.author-role{color:var(--dim);font-size:.78rem}
+
+/* CTA BANNER */
+.cta-band{background:var(--red);padding:88px 6%;text-align:center;position:relative;overflow:hidden}
+.cta-band h2{font-size:clamp(2rem,4vw,3.8rem);letter-spacing:-1px;margin-bottom:16px}
+.cta-band p{font-size:1.05rem;opacity:.85;margin-bottom:40px;color:rgba(255,255,255,.9)}
+.btn-white{background:#fff;color:var(--red);padding:16px 42px;border-radius:3px;font-family:var(--fh);font-weight:800;font-size:.9rem;letter-spacing:1.2px;text-transform:uppercase;display:inline-flex;align-items:center;gap:10px;transition:all .22s;border:none}
+.btn-white:hover{transform:translateY(-2px);box-shadow:0 10px 32px rgba(0,0,0,.3)}
+.cta-bg-svg{position:absolute;inset:0;width:100%;height:100%;opacity:.08}
+
+/* CONTACT */
+.contact-grid{display:grid;grid-template-columns:1fr 1.6fr;gap:80px;align-items:start}
+.contact-info h3{font-size:1.6rem;margin-bottom:28px}
+.c-detail{display:flex;gap:16px;align-items:center;margin-bottom:20px}
+.c-icon{width:46px;height:46px;background:rgba(204,24,24,.1);border:1px solid rgba(204,24,24,.2);border-radius:8px;display:flex;align-items:center;justify-content:center;flex-shrink:0;color:var(--red)}
+.c-detail p{color:var(--muted);font-size:.88rem}
+.c-detail a{color:var(--muted);transition:color .2s}
+.c-detail a:hover{color:var(--red)}
+.wa-btn{display:inline-flex;align-items:center;gap:10px;background:#25D366;color:#fff;padding:12px 24px;border-radius:4px;font-family:var(--fh);font-weight:700;font-size:.85rem;margin-top:24px;transition:all .2s}
+.wa-btn:hover{background:#1da851;transform:translateY(-2px)}
+
+/* FORM */
+.c-form{display:flex;flex-direction:column;gap:18px}
+.f-row{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.f-grp{display:flex;flex-direction:column;gap:7px}
+.f-grp label{font-family:var(--fh);font-size:.72rem;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;color:var(--muted)}
+.f-grp input,.f-grp select,.f-grp textarea{background:var(--s1);border:1px solid var(--border);border-radius:3px;color:#fff;padding:13px 16px;font-family:var(--fb);font-size:.92rem;transition:border-color .2s;width:100%}
+.f-grp input:focus,.f-grp select:focus,.f-grp textarea:focus{outline:none;border-color:var(--red)}
+.f-grp select option{background:var(--s2)}
+.f-grp textarea{min-height:110px;resize:vertical}
+.f-submit{background:var(--red);color:#fff;padding:15px;border:none;border-radius:3px;font-family:var(--fh);font-weight:700;font-size:.88rem;letter-spacing:1.2px;text-transform:uppercase;transition:all .22s}
+.f-submit:hover{background:var(--red-dark);transform:translateY(-2px)}
+#form-msg{text-align:center;font-size:.88rem;padding:10px;border-radius:4px;display:none}
+#form-msg.ok{background:rgba(34,197,94,.15);border:1px solid rgba(34,197,94,.3);color:#22c55e}
+#form-msg.err{background:rgba(204,24,24,.15);border:1px solid rgba(204,24,24,.3);color:var(--red)}
+
+/* FOOTER */
+footer{background:var(--s1);border-top:1px solid var(--border);padding:64px 6% 32px}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:48px;margin-bottom:48px}
+.footer-brand p{color:var(--muted);font-size:.85rem;margin-top:16px;line-height:1.7;max-width:270px}
+.footer-col h5{font-family:var(--fh);font-size:.78rem;font-weight:700;letter-spacing:1.8px;text-transform:uppercase;color:#fff;margin-bottom:16px}
+.footer-col ul{list-style:none}
+.footer-col ul li{margin-bottom:9px}
+.footer-col ul li a{color:var(--muted);font-size:.85rem;transition:color .2s}
+.footer-col ul li a:hover{color:var(--red)}
+.footer-bottom{border-top:1px solid var(--border);padding-top:24px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+.footer-bottom p{color:var(--dim);font-size:.8rem}
+.admin-link{color:var(--dim);font-size:.75rem;background:none;border:none;transition:color .2s;font-family:var(--fb)}
+.admin-link:hover{color:var(--red)}
+
+/* WHATSAPP FAB */
+.wa-fab{position:fixed;bottom:28px;right:28px;width:58px;height:58px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;z-index:900;box-shadow:0 4px 20px rgba(37,211,102,.4);transition:transform .2s}
+.wa-fab:hover{transform:scale(1.1)}
+
+/* CRM PANEL */
+#crm{display:none;position:fixed;inset:0;z-index:9990;background:var(--black)}
+.crm-sidebar{width:240px;background:var(--s1);border-right:1px solid var(--border);height:100%;position:fixed;left:0;top:0;padding:28px 20px;display:flex;flex-direction:column;gap:0}
+.crm-logo{font-family:var(--fh);font-size:1.1rem;font-weight:900;margin-bottom:36px}
+.crm-logo em{color:var(--red);font-style:normal}
+.crm-nav{list-style:none;flex:1}
+.crm-nav li{margin-bottom:3px}
+.crm-nav a{display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:6px;color:var(--muted);font-size:.85rem;font-weight:500;transition:all .2s;cursor:pointer}
+.crm-nav a.active,.crm-nav a:hover{background:rgba(204,24,24,.12);color:var(--red)}
+.crm-main{margin-left:240px;padding:32px;height:100%;overflow-y:auto}
+.crm-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:32px}
+.crm-top h2{font-size:1.4rem;font-weight:800}
+.crm-x{background:var(--s1);border:1px solid var(--border);color:#fff;padding:8px 18px;border-radius:4px;font-family:var(--fh);font-size:.78rem;font-weight:700;letter-spacing:.8px;text-transform:uppercase;transition:all .2s}
+.crm-x:hover{border-color:var(--red);color:var(--red)}
+.crm-kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:28px}
+.kpi{background:var(--s1);border:1px solid var(--border);border-radius:8px;padding:22px}
+.kpi-n{font-family:var(--fh);font-size:2.2rem;font-weight:900;color:var(--red);line-height:1}
+.kpi-l{color:var(--muted);font-size:.78rem;margin-top:6px;font-weight:500}
+.crm-tbl-wrap{background:var(--s1);border:1px solid var(--border);border-radius:8px;overflow:hidden}
+.crm-tbl-top{padding:20px 24px;border-bottom:1px solid var(--border);display:flex;justify-content:space-between;align-items:center}
+.crm-tbl-top h3{font-size:.95rem;font-weight:700}
+.clear-btn{background:rgba(204,24,24,.12);border:1px solid rgba(204,24,24,.3);color:var(--red);padding:6px 14px;border-radius:4px;font-size:.75rem;font-weight:700;font-family:var(--fh);letter-spacing:.5px;transition:all .2s}
+.clear-btn:hover{background:var(--red);color:#fff}
+table{width:100%;border-collapse:collapse}
+th{background:rgba(255,255,255,.03);padding:11px 18px;text-align:left;font-family:var(--fh);font-size:.72rem;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--dim);border-bottom:1px solid var(--border)}
+td{padding:15px 18px;border-bottom:1px solid var(--border);font-size:.85rem;color:var(--muted)}
+tr:last-child td{border-bottom:none}
+tr:hover td{background:rgba(255,255,255,.02)}
+.badge{display:inline-block;padding:3px 10px;border-radius:100px;font-size:.72rem;font-weight:700;font-family:var(--fh);letter-spacing:.3px}
+.b-new{background:rgba(204,24,24,.18);color:var(--red)}
+.b-cont{background:rgba(201,168,76,.18);color:var(--gold)}
+.b-conv{background:rgba(34,197,94,.18);color:#22c55e}
+.empty-tbl{text-align:center;padding:48px;color:var(--dim);font-size:.9rem}
+
+/* CRM LOGIN */
+#crm-login{position:fixed;inset:0;z-index:9995;background:rgba(13,13,13,.97);display:flex;align-items:center;justify-content:center}
+.login-box{background:var(--s1);border:1px solid var(--border);border-radius:12px;padding:52px 44px;width:100%;max-width:400px;text-align:center}
+.login-box h2{font-size:1.6rem;margin-bottom:8px}
+.login-box p{color:var(--muted);font-size:.88rem;margin-bottom:36px}
+.login-box input{width:100%;background:var(--s2);border:1px solid var(--border);border-radius:4px;color:#fff;padding:14px 16px;font-size:1rem;margin-bottom:14px;text-align:center;letter-spacing:4px;font-family:var(--fb);transition:border-color .2s}
+.login-box input:focus{outline:none;border-color:var(--red)}
+.login-btn{width:100%;background:var(--red);color:#fff;padding:14px;border:none;border-radius:4px;font-family:var(--fh);font-weight:700;font-size:.88rem;letter-spacing:1.2px;text-transform:uppercase;transition:background .2s}
+.login-btn:hover{background:var(--red-dark)}
+.login-err{color:#f87171;font-size:.82rem;margin-top:10px;display:none}
+.login-cancel{margin-top:14px;background:none;border:none;color:var(--dim);font-size:.8rem;font-family:var(--fb);transition:color .2s}
+.login-cancel:hover{color:#fff}
+
+/* SCROLL REVEAL */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .65s ease,transform .65s ease}
+.reveal.in{opacity:1;transform:translateY(0)}
+.reveal-l{opacity:0;transform:translateX(-28px);transition:opacity .65s ease,transform .65s ease}
+.reveal-l.in{opacity:1;transform:translateX(0)}
+.reveal-r{opacity:0;transform:translateX(28px);transition:opacity .65s ease,transform .65s ease}
+.reveal-r.in{opacity:1;transform:translateX(0)}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}
+.d4{transition-delay:.4s}.d5{transition-delay:.5s}.d6{transition-delay:.6s}
+.d7{transition-delay:.7s}.d8{transition-delay:.8s}
+
+/* SVG DRAW ANIMATION */
+@keyframes draw{from{stroke-dashoffset:400}to{stroke-dashoffset:0}}
+.svc-icon path,.svc-icon circle,.svc-icon rect,.svc-icon polyline,.svc-icon line,.svc-icon polygon{stroke-dasharray:400;stroke-dashoffset:400;animation:draw .9s ease forwards}
+.svc-card:nth-child(2) .svc-icon path{animation-delay:.05s}
+.svc-card:nth-child(3) .svc-icon path{animation-delay:.1s}
+
+/* Why visual animation */
+@keyframes spin-slow{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+.ring-spin{animation:spin-slow 20s linear infinite;transform-origin:center}
+.ring-spin-rev{animation:spin-slow 14s linear infinite reverse;transform-origin:center}
+.float-el{animation:float 4s ease-in-out infinite}
+.float-el-2{animation:float 5.5s ease-in-out infinite .8s}
+
+/* CTA BG patterns */
+@keyframes drift{from{transform:translateX(0) translateY(0)}to{transform:translateX(-60px) translateY(-40px)}}
+.drift-el{animation:drift 12s ease-in-out infinite alternate}
+.drift-el-2{animation:drift 9s ease-in-out infinite alternate-reverse}
+
+/* RESPONSIVE */
+@media(max-width:1100px){
+  .svc-grid{grid-template-columns:repeat(2,1fr)}
+  .why-grid{grid-template-columns:1fr}
+  .why-visual{display:none}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:900px){
+  .nav-links,.nav-cta{display:none}
+  .hamburger{display:flex}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+  .proc-grid{grid-template-columns:repeat(2,1fr)}
+  .proc-grid::before{display:none}
+  .testi-grid{grid-template-columns:1fr}
+  .port-grid{grid-template-columns:1fr 1fr}
+  .contact-grid{grid-template-columns:1fr;gap:48px}
+  .f-row{grid-template-columns:1fr}
+  .crm-sidebar{display:none}
+  .crm-main{margin-left:0}
+  .crm-kpis{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:600px){
+  .sec{padding:72px 5%}
+  .svc-grid{grid-template-columns:1fr}
+  .port-grid{grid-template-columns:1fr}
+  .stats-grid{grid-template-columns:1fr}
+  .trust{gap:24px}
+  .footer-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<!-- SCROLL PROGRESS -->
+<div id="sp"></div>
+
+<!-- NAV -->
+<nav id="nav">
+  <a href="#home" class="nav-logo">
+    <svg class="nav-logo-svg" viewBox="0 0 42 42" fill="none">
+      <circle cx="21" cy="21" r="21" fill="#CC1818"/>
+      <path d="M13 12h8.5a6.5 6.5 0 0 1 0 13H17v5h-4V12z" fill="white"/>
+      <path d="M17 15v7h4.5a3.5 3.5 0 0 0 0-7H17z" fill="#CC1818"/>
+    </svg>
+    <span class="nav-logo-text">PHILKAY <em>BRANDING</em></span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#portfolio">Portfolio</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a href="#contact" class="nav-cta">Get a Quote</a>
+  <button class="hamburger" id="hbg" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- MOBILE NAV -->
+<nav class="mob-nav" id="mob-nav">
+  <button class="mob-close" id="mob-close">✕</button>
+  <a href="#services" class="mob-link">Services</a>
+  <a href="#about" class="mob-link">About</a>
+  <a href="#portfolio" class="mob-link">Portfolio</a>
+  <a href="#contact" class="mob-link">Contact</a>
+  <a href="#contact" class="btn-red">Get a Quote</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <canvas id="hero-canvas"></canvas>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="hero-badge"><span class="pulse-dot"></span>Johannesburg's #1 Branding Partner</div>
+    <h1>MAKE YOUR<br><span class="red">BRAND</span><br><span class="outline">UNFORGETTABLE</span></h1>
+    <p class="hero-sub">One-stop T-shirt printing, corporate gifts &amp; promotional merchandise. We help South African businesses get noticed, remembered and chosen.</p>
+    <div class="hero-actions">
+      <a href="#contact" class="btn-red">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 12V22H4V12"/><path d="M22 7H2v5h20V7z"/><path d="M12 22V7"/><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></svg>
+        Get a Free Quote
+      </a>
+      <a href="#services" class="btn-ghost">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><polyline points="8 12 12 16 16 12"/><line x1="12" y1="8" x2="12" y2="16"/></svg>
+        Our Services
+      </a>
+    </div>
+  </div>
+
+  <!-- Floating hero visual — animated T-shirt SVG -->
+  <div class="hero-float">
+    <svg width="320" height="320" viewBox="0 0 320 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <!-- outer glow ring -->
+      <circle cx="160" cy="160" r="155" stroke="rgba(204,24,24,0.1)" stroke-width="1"/>
+      <circle cx="160" cy="160" r="130" stroke="rgba(204,24,24,0.15)" stroke-width="1" stroke-dasharray="4 6"/>
+      <!-- animated ring -->
+      <g class="ring-spin">
+        <circle cx="160" cy="160" r="108" stroke="rgba(204,24,24,0.2)" stroke-width="1" stroke-dasharray="8 16"/>
+      </g>
+      <g class="ring-spin-rev">
+        <circle cx="160" cy="160" r="88" stroke="rgba(255,255,255,0.06)" stroke-width="1" stroke-dasharray="4 8"/>
+      </g>
+      <!-- center card -->
+      <rect x="80" y="90" width="160" height="140" rx="12" fill="rgba(20,20,20,0.9)" stroke="rgba(204,24,24,0.4)" stroke-width="1.5"/>
+      <!-- T-shirt icon inside card -->
+      <g class="float-el" style="transform-origin:160px 160px">
+        <path d="M130 118 L115 138 L133 143 L133 180 L187 180 L187 143 L205 138 L190 118 L177 128 A17 17 0 0 1 143 128 Z" fill="none" stroke="#CC1818" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <!-- brand mark on shirt -->
+        <path d="M148 152 L160 158 L172 152" stroke="rgba(204,24,24,0.5)" stroke-width="1.5" stroke-linecap="round"/>
+        <circle cx="160" cy="162" r="3" fill="rgba(204,24,24,0.4)"/>
+      </g>
+      <!-- corner dots -->
+      <circle cx="82" cy="92" r="3" fill="rgba(204,24,24,0.5)" class="float-el-2"/>
+      <circle cx="238" cy="92" r="3" fill="rgba(204,24,24,0.3)" class="float-el"/>
+      <circle cx="82" cy="228" r="3" fill="rgba(204,24,24,0.3)" class="float-el-2"/>
+      <circle cx="238" cy="228" r="3" fill="rgba(204,24,24,0.5)" class="float-el"/>
+      <!-- orbiting dots -->
+      <g class="ring-spin">
+        <circle cx="160" cy="52" r="5" fill="rgba(204,24,24,0.6)"/>
+      </g>
+      <g class="ring-spin-rev">
+        <circle cx="268" cy="160" r="4" fill="rgba(201,168,76,0.5)"/>
+      </g>
+    </svg>
+  </div>
+
+  <div class="hero-scroll">
+    <div class="scroll-bar"></div>
+    <span class="scroll-label">Scroll</span>
+  </div>
+</section>
+
+<!-- TRUST BAR -->
+<div class="trust">
+  <div class="trust-item">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+    Quality Guaranteed
+  </div>
+  <div class="trust-item">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+    Fast Turnaround
+  </div>
+  <div class="trust-item">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+    500+ Happy Clients
+  </div>
+  <div class="trust-item">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+    Bulk Order Specialists
+  </div>
+  <div class="trust-item">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+    100% SA Owned
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section class="sec" id="services">
+  <div class="sec-hdr">
+    <p class="sec-label reveal">What We Do</p>
+    <h2 class="sec-title reveal d1">Everything Your Brand Needs,<br>Under One Roof</h2>
+    <p class="sec-desc reveal d2">From custom T-shirts to full corporate gift packages — we brand it, print it, and deliver it. Professional quality, competitive pricing, every time.</p>
+  </div>
+  <div class="svc-grid">
+    <div class="svc-card reveal">
+      <span class="svc-num">01</span>
+      <svg class="svc-icon" viewBox="0 0 52 52" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M19 10 L10 22 L20 25 L20 44 L32 44 L32 25 L42 22 L33 10 L28.5 15 A6 6 0 0 1 23.5 15 Z"/>
+        <path d="M23 32 L26 34 L29 32"/>
+        <circle cx="26" cy="37" r="1.5" fill="currentColor" stroke="none"/>
+      </svg>
+      <h3>T-Shirt &amp; Apparel Printing</h3>
+      <p>Custom screen printing, heat transfer &amp; embroidery on T-shirts, polo shirts, hoodies and more. Any colour, any design, any quantity.</p>
+    </div>
+    <div class="svc-card reveal d1">
+      <span class="svc-num">02</span>
+      <svg class="svc-icon" viewBox="0 0 52 52" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="8" y="20" width="36" height="24" rx="2"/>
+        <path d="M16 20V16a10 10 0 0 1 20 0v4"/>
+        <path d="M26 30 v4"/>
+        <path d="M22 30 l4 4 4-4"/>
+        <path d="M8 28 h36"/>
+        <path d="M26 20 v-2"/>
+      </svg>
+      <h3>Corporate Gifts</h3>
+      <p>Branded notebooks, mugs, USB drives, pens &amp; luxury gift sets. Leave a lasting impression on clients, staff and stakeholders.</p>
+    </div>
+    <div class="svc-card reveal d2">
+      <span class="svc-num">03</span>
+      <svg class="svc-icon" viewBox="0 0 52 52" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M30 14 L44 20 L44 32 L30 38 L30 14z"/>
+        <path d="M30 14 L8 20 L8 32 L30 38"/>
+        <path d="M8 20 L30 26 L44 20"/>
+        <path d="M30 26 L30 38"/>
+        <circle cx="8" cy="26" r="3" fill="none"/>
+        <path d="M5 36 L8 29"/>
+      </svg>
+      <h3>Promotional Items</h3>
+      <p>Keyrings, bags, caps, lanyards, water bottles and 500+ more branded items. Perfect for events, expos and marketing campaigns.</p>
+    </div>
+    <div class="svc-card reveal d3">
+      <span class="svc-num">04</span>
+      <svg class="svc-icon" viewBox="0 0 52 52" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M14 10 h24 l4 6 -4 6 H14 l-4-6 z"/>
+        <path d="M10 22 h32"/>
+        <path d="M14 22 L12 42 h28 L38 22"/>
+        <path d="M20 32 h12"/>
+        <path d="M20 36 h8"/>
+      </svg>
+      <h3>Signage &amp; Banners</h3>
+      <p>Pull-up banners, mesh banners, wall decals, shop fronts and vehicle graphics. Make your space speak for your brand.</p>
+    </div>
+    <div class="svc-card reveal d4">
+      <span class="svc-num">05</span>
+      <svg class="svc-icon" viewBox="0 0 52 52" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M16 14 h20 v24 H16 z"/>
+        <path d="M20 10 v8 M32 10 v8"/>
+        <path d="M20 24 h12 M20 28 h8 M20 32 h10"/>
+        <path d="M10 44 h32"/>
+      </svg>
+      <h3>Print &amp; Marketing Materials</h3>
+      <p>Business cards, flyers, brochures, catalogues and posters. High-quality offset and digital printing for all marketing collateral.</p>
+    </div>
+    <div class="svc-card reveal d5">
+      <span class="svc-num">06</span>
+      <svg class="svc-icon" viewBox="0 0 52 52" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M15 40 L8 44 L12 37"/>
+        <path d="M12 37 L34 15 A4 4 0 0 1 40 21 L18 43 Z"/>
+        <path d="M30 19 L36 25"/>
+        <circle cx="22" cy="30" r="2" fill="currentColor" stroke="none"/>
+      </svg>
+      <h3>Brand Identity &amp; Design</h3>
+      <p>Logo design, brand guidelines, colour palettes and visual identity systems. Build a brand that stands apart from the competition.</p>
+    </div>
+    <div class="svc-card reveal d6">
+      <span class="svc-num">07</span>
+      <svg class="svc-icon" viewBox="0 0 52 52" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M20 10 L32 10 L38 16 L38 44 H14 V10 Z"/>
+        <path d="M30 10 v8 h8"/>
+        <path d="M19 26 h14 M19 30 h14 M19 34 h9"/>
+        <path d="M40 32 l5 5 -3 3 -5-5"/>
+        <circle cx="44" cy="39" r="2.5"/>
+      </svg>
+      <h3>Corporate Clothing &amp; Uniforms</h3>
+      <p>Full uniform solutions from concept to delivery — formal shirts, overalls, PPE, workwear and event attire with your branding.</p>
+    </div>
+    <div class="svc-card reveal d7">
+      <span class="svc-num">08</span>
+      <svg class="svc-icon" viewBox="0 0 52 52" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M10 18 h32 v22 H10 z"/>
+        <path d="M10 24 h32"/>
+        <path d="M16 18 V12 H36 V18"/>
+        <path d="M10 40 L16 46 H36 L42 40"/>
+        <circle cx="26" cy="32" r="4"/>
+        <path d="M26 28 v-2 M26 36 v2 M22 32 h-2 M30 32 h2"/>
+      </svg>
+      <h3>Event &amp; Bulk Merchandise</h3>
+      <p>Large-scale event merchandise, team kits, conference packs and bulk branded orders. No quantity too big — we deliver on time.</p>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="sec sec-bg" id="about">
+  <div class="sec-hdr reveal">
+    <p class="sec-label">The Numbers</p>
+    <h2 class="sec-title">Trusted by Hundreds of<br>South African Businesses</h2>
+  </div>
+  <div class="stats-grid">
+    <div class="stat-box reveal">
+      <div class="stat-n"><span class="counter" data-target="500">0</span><span class="suf">+</span></div>
+      <div class="stat-l">Happy Clients</div>
+    </div>
+    <div class="stat-box reveal d1">
+      <div class="stat-n"><span class="counter" data-target="12">0</span><span class="suf">+</span></div>
+      <div class="stat-l">Years Experience</div>
+    </div>
+    <div class="stat-box reveal d2">
+      <div class="stat-n"><span class="counter" data-target="50">0</span><span class="suf">K+</span></div>
+      <div class="stat-l">Items Printed</div>
+    </div>
+    <div class="stat-box reveal d3">
+      <div class="stat-n"><span class="counter" data-target="100">0</span><span class="suf">%</span></div>
+      <div class="stat-l">Client Satisfaction</div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="sec">
+  <div class="sec-hdr reveal">
+    <p class="sec-label">How It Works</p>
+    <h2 class="sec-title">Simple. Fast. Professional.</h2>
+    <p class="sec-desc">From brief to branded — our streamlined process makes getting your branded merchandise effortless.</p>
+  </div>
+  <div class="proc-grid">
+    <div class="proc-step reveal">
+      <div class="proc-num">
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 16 h16 M8 10 h16 M8 22 h10"/></svg>
+      </div>
+      <h3>Tell Us Your Needs</h3>
+      <p>Share your requirements — product type, quantities, branding details and deadline. We listen, then advise.</p>
+    </div>
+    <div class="proc-step reveal d2">
+      <div class="proc-num">
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 24 L12 18 L18 22 L26 10"/><path d="M20 10 h6 v6"/></svg>
+      </div>
+      <h3>Receive a Quote</h3>
+      <p>We send you a competitive, transparent quote within 24 hours. No hidden fees. No surprises.</p>
+    </div>
+    <div class="proc-step reveal d4">
+      <div class="proc-num">
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="6" y="6" width="20" height="20" rx="3"/><path d="M6 12 h20"/><circle cx="12" cy="19" r="2"/><path d="M18 17 h4 M18 21 h3"/></svg>
+      </div>
+      <h3>Approve Your Proof</h3>
+      <p>We prepare a digital mockup or sample. You approve it before a single item goes to print.</p>
+    </div>
+    <div class="proc-step reveal d6">
+      <div class="proc-num">
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 10 h20 v14 H6 z"/><path d="M6 18 h20"/><path d="M6 24 L10 28 H22 L26 24"/><path d="M11 10 V7 h10 v3"/></svg>
+      </div>
+      <h3>Collect or Deliver</h3>
+      <p>Your branded merchandise is packaged and ready. Collect from our Joburg store or have it delivered to your door.</p>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section class="sec sec-bg">
+  <div class="why-grid">
+    <div>
+      <p class="sec-label reveal">Why Philkay</p>
+      <h2 class="sec-title reveal d1">More Than Just Printing —<br>A Brand Partner</h2>
+      <p class="sec-desc reveal d2" style="margin-bottom:40px">We've helped hundreds of South African brands, corporates and startups look bigger, bolder and more professional. Here's why they keep coming back.</p>
+      <div class="why-features">
+        <div class="why-feat reveal d2">
+          <div class="why-feat-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <div class="why-feat">
+            <div>
+              <h4>Quality You Can See &amp; Feel</h4>
+              <p>We use premium materials and industry-leading print techniques. Every item leaves our floor to the highest standard.</p>
+            </div>
+          </div>
+        </div>
+        <div class="why-feat reveal d3">
+          <div class="why-feat-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <div class="why-feat">
+            <div>
+              <h4>Fast Turnaround Times</h4>
+              <p>We understand deadlines. Most standard orders are completed in 5–7 business days. Urgent orders handled on request.</p>
+            </div>
+          </div>
+        </div>
+        <div class="why-feat reveal d4">
+          <div class="why-feat-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+          </div>
+          <div class="why-feat">
+            <div>
+              <h4>Competitive Pricing</h4>
+              <p>No inflated agency mark-ups. Direct pricing that makes branded merchandise accessible to businesses of all sizes.</p>
+            </div>
+          </div>
+        </div>
+        <div class="why-feat reveal d5">
+          <div class="why-feat-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <div class="why-feat">
+            <div>
+              <h4>Personal Service</h4>
+              <p>You deal directly with Phillip, our Marketing Manager. No call centres, no delays — just personal, responsive service.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="why-visual">
+      <svg width="480" height="480" viewBox="0 0 480 480" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <!-- outer rings -->
+        <circle cx="240" cy="240" r="230" stroke="rgba(204,24,24,0.06)" stroke-width="1"/>
+        <circle cx="240" cy="240" r="200" stroke="rgba(204,24,24,0.08)" stroke-width="1" stroke-dasharray="6 10"/>
+        <g class="ring-spin">
+          <circle cx="240" cy="240" r="175" stroke="rgba(204,24,24,0.12)" stroke-width="1.5" stroke-dasharray="4 12"/>
+        </g>
+        <g class="ring-spin-rev">
+          <circle cx="240" cy="240" r="150" stroke="rgba(255,255,255,0.05)" stroke-width="1" stroke-dasharray="8 16"/>
+        </g>
+        <!-- center hexagon -->
+        <polygon points="240,160 300,200 300,280 240,320 180,280 180,200" fill="rgba(20,20,20,0.95)" stroke="rgba(204,24,24,0.3)" stroke-width="1.5"/>
+        <!-- P logo in center -->
+        <circle cx="240" cy="240" r="44" fill="#CC1818"/>
+        <path d="M224 218h18a14 14 0 0 1 0 28h-10v14h-8V218z" fill="white"/>
+        <path d="M232 224v16h10a8 8 0 0 0 0-16h-10z" fill="#CC1818"/>
+        <!-- orbiting elements -->
+        <g class="ring-spin" style="transform-origin:240px 240px">
+          <circle cx="240" cy="64" r="8" fill="rgba(204,24,24,0.7)"/>
+        </g>
+        <g class="ring-spin-rev" style="transform-origin:240px 240px">
+          <circle cx="416" cy="240" r="6" fill="rgba(201,168,76,0.6)"/>
+        </g>
+        <g class="ring-spin" style="transform-origin:240px 240px;animation-duration:25s">
+          <circle cx="64" cy="240" r="5" fill="rgba(255,255,255,0.3)"/>
+        </g>
+        <g class="ring-spin-rev" style="transform-origin:240px 240px;animation-duration:18s">
+          <circle cx="240" cy="416" r="7" fill="rgba(204,24,24,0.4)"/>
+        </g>
+        <!-- decorative paths -->
+        <path d="M240 64 Q350 100 416 240 Q350 380 240 416 Q130 380 64 240 Q130 100 240 64Z" stroke="rgba(204,24,24,0.05)" stroke-width="1" fill="none"/>
+        <!-- service tags orbiting -->
+        <g class="float-el" style="transform-origin:335px 145px">
+          <rect x="300" y="120" width="90" height="26" rx="13" fill="rgba(204,24,24,0.15)" stroke="rgba(204,24,24,0.3)" stroke-width="1"/>
+          <text x="345" y="137" text-anchor="middle" font-family="Montserrat,sans-serif" font-size="10" font-weight="700" fill="#CC1818">T-SHIRTS</text>
+        </g>
+        <g class="float-el-2" style="transform-origin:90px 155px">
+          <rect x="60" y="130" width="90" height="26" rx="13" fill="rgba(201,168,76,0.12)" stroke="rgba(201,168,76,0.3)" stroke-width="1"/>
+          <text x="105" y="147" text-anchor="middle" font-family="Montserrat,sans-serif" font-size="10" font-weight="700" fill="#C9A84C">GIFTS</text>
+        </g>
+        <g class="float-el" style="transform-origin:345px 340px">
+          <rect x="305" y="327" width="90" height="26" rx="13" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.15)" stroke-width="1"/>
+          <text x="350" y="344" text-anchor="middle" font-family="Montserrat,sans-serif" font-size="10" font-weight="700" fill="rgba(255,255,255,0.6)">SIGNAGE</text>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- PORTFOLIO -->
+<section class="sec" id="portfolio">
+  <div class="sec-hdr reveal">
+    <p class="sec-label">Our Work</p>
+    <h2 class="sec-title">Brands We've Helped<br>Stand Out</h2>
+    <p class="sec-desc">A snapshot of what we create — from corporate merchandise packages to creative apparel campaigns.</p>
+  </div>
+  <div class="port-grid">
+    <div class="port-item reveal">
+      <svg class="port-item-svg" viewBox="0 0 120 90" fill="none" stroke="currentColor" stroke-width="1.5">
+        <path d="M40 20 L28 35 L42 39 L42 70 L78 70 L78 39 L92 35 L80 20 L72 26 A14 14 0 0 1 48 26 Z"/>
+        <text x="60" y="50" text-anchor="middle" font-size="8" fill="white" stroke="none" font-family="Montserrat,sans-serif" font-weight="700">BRAND</text>
+      </svg>
+      <div class="port-overlay">
+        <div class="port-label"><span>Corporate T-Shirts</span><br><h4>Team Uniform Branding</h4></div>
+      </div>
+    </div>
+    <div class="port-item reveal d1">
+      <svg class="port-item-svg" viewBox="0 0 120 90" fill="none" stroke="currentColor" stroke-width="1.5">
+        <rect x="30" y="25" width="60" height="45" rx="4"/>
+        <path d="M30 38 h60"/>
+        <path d="M45 25 V18 h30 v7"/>
+        <path d="M30 55 h60"/>
+        <circle cx="60" cy="47" r="6"/>
+      </svg>
+      <div class="port-overlay">
+        <div class="port-label"><span>Corporate Gifts</span><br><h4>Executive Gift Sets</h4></div>
+      </div>
+    </div>
+    <div class="port-item reveal d2">
+      <svg class="port-item-svg" viewBox="0 0 120 90" fill="none" stroke="currentColor" stroke-width="1.5">
+        <rect x="20" y="20" width="80" height="50" rx="3"/>
+        <line x1="20" y1="35" x2="100" y2="35"/>
+        <text x="60" y="60" text-anchor="middle" font-size="10" fill="white" stroke="none" font-family="Montserrat,sans-serif" font-weight="800">PHILKAY</text>
+      </svg>
+      <div class="port-overlay">
+        <div class="port-label"><span>Signage</span><br><h4>Pull-Up Banners</h4></div>
+      </div>
+    </div>
+    <div class="port-item reveal d3">
+      <svg class="port-item-svg" viewBox="0 0 120 90" fill="none" stroke="currentColor" stroke-width="1.5">
+        <path d="M25 30 h70 l-8 30 H33 Z"/>
+        <path d="M35 30 L30 15 h60 L85 30"/>
+        <line x1="25" y1="30" x2="35" y2="30"/>
+        <circle cx="60" cy="47" r="8"/>
+        <path d="M56 47 l3 3 5-5"/>
+      </svg>
+      <div class="port-overlay">
+        <div class="port-label"><span>Promotional</span><br><h4>Branded Caps &amp; Bags</h4></div>
+      </div>
+    </div>
+    <div class="port-item reveal d4">
+      <svg class="port-item-svg" viewBox="0 0 120 90" fill="none" stroke="currentColor" stroke-width="1.5">
+        <rect x="25" y="20" width="45" height="60" rx="3"/>
+        <line x1="25" y1="33" x2="70" y2="33"/>
+        <line x1="33" y1="42" x2="62" y2="42"/>
+        <line x1="33" y1="50" x2="62" y2="50"/>
+        <line x1="33" y1="58" x2="50" y2="58"/>
+        <circle cx="82" cy="55" r="16"/>
+        <path d="M82 45 v10 l6 5"/>
+      </svg>
+      <div class="port-overlay">
+        <div class="port-label"><span>Print</span><br><h4>Brochures &amp; Flyers</h4></div>
+      </div>
+    </div>
+    <div class="port-item reveal d5">
+      <svg class="port-item-svg" viewBox="0 0 120 90" fill="none" stroke="currentColor" stroke-width="1.5">
+        <circle cx="60" cy="45" r="28"/>
+        <circle cx="60" cy="45" r="18"/>
+        <circle cx="60" cy="45" r="8" fill="currentColor"/>
+        <line x1="60" y1="17" x2="60" y2="73"/>
+        <line x1="32" y1="45" x2="88" y2="45"/>
+      </svg>
+      <div class="port-overlay">
+        <div class="port-label"><span>Identity</span><br><h4>Logo &amp; Brand Design</h4></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="sec sec-bg">
+  <div class="sec-hdr reveal">
+    <p class="sec-label">Client Feedback</p>
+    <h2 class="sec-title">What Our Clients Say</h2>
+  </div>
+  <div class="testi-grid">
+    <div class="testi-card reveal">
+      <div class="stars">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+      </div>
+      <blockquote>"Philkay Branding did an outstanding job on our company uniforms. The quality exceeded our expectations and Phillip was incredibly helpful throughout. Our team looked amazing at the conference!"</blockquote>
+      <div class="testi-author">
+        <div class="avatar">TM</div>
+        <div>
+          <div class="author-name">Themba Mokoena</div>
+          <div class="author-role">HR Director, Joburg Corp</div>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card reveal d2">
+      <div class="stars">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+      </div>
+      <blockquote>"We ordered 300 branded tote bags for our product launch. Philkay delivered on time, on budget, and the print quality was flawless. Already placed a second order for our next campaign."</blockquote>
+      <div class="testi-author">
+        <div class="avatar">SN</div>
+        <div>
+          <div class="author-name">Siphiwe Nkosi</div>
+          <div class="author-role">Marketing Manager, StartupSA</div>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card reveal d4">
+      <div class="stars">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+      </div>
+      <blockquote>"The corporate gift hampers Philkay put together for our client year-end function were a massive hit. Everyone was impressed. Phillip's attention to detail and service is unmatched."</blockquote>
+      <div class="testi-author">
+        <div class="avatar">LC</div>
+        <div>
+          <div class="author-name">Lerato Cele</div>
+          <div class="author-role">Events Coordinator, GrowSA</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BANNER -->
+<section class="cta-band">
+  <svg class="cta-bg-svg" viewBox="0 0 1200 300" fill="none" preserveAspectRatio="xMidYMid slice">
+    <g class="drift-el">
+      <circle cx="150" cy="80" r="120" stroke="white" stroke-width="1"/>
+      <circle cx="150" cy="80" r="80" stroke="white" stroke-width="1" stroke-dasharray="8 12"/>
+    </g>
+    <g class="drift-el-2">
+      <circle cx="1050" cy="220" r="140" stroke="white" stroke-width="1"/>
+      <circle cx="1050" cy="220" r="90" stroke="white" stroke-width="1" stroke-dasharray="4 8"/>
+    </g>
+    <circle cx="600" cy="150" r="60" stroke="white" stroke-width=".5" stroke-dasharray="3 6"/>
+  </svg>
+  <h2 class="reveal">Ready to Make Your Brand<br>Impossible to Ignore?</h2>
+  <p class="reveal d1">Get in touch today for a free, no-obligation quote. Fast response. Competitive pricing. Guaranteed quality.</p>
+  <a href="#contact" class="btn-white reveal d2">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.41 2 2 0 0 1 3.6 1h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.6a16 16 0 0 0 6 6l.96-.96a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 21.68 16z"/></svg>
+    Get Your Free Quote Now
+  </a>
+</section>
+
+<!-- CONTACT -->
+<section class="sec" id="contact">
+  <div class="contact-grid">
+    <div>
+      <p class="sec-label reveal">Get In Touch</p>
+      <h3 class="reveal d1" style="font-size:clamp(1.5rem,2.5vw,2.2rem);font-family:var(--fh);font-weight:800;line-height:1.2;margin-bottom:28px">Let's Brand Your<br>Business Today</h3>
+      <div class="c-detail reveal d2">
+        <div class="c-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.41 2 2 0 0 1 3.6 1h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.6a16 16 0 0 0 6 6l.96-.96a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 21.68 16z"/></svg>
+        </div>
+        <div>
+          <p>Call Phillip — Marketing Manager</p>
+          <p><a href="tel:0730317656">073 031 7656</a> &nbsp;/&nbsp; <a href="tel:0110482900">011 048 2900</a></p>
+        </div>
+      </div>
+      <div class="c-detail reveal d3">
+        <div class="c-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        </div>
+        <div>
+          <p>Email us anytime</p>
+          <p><a href="mailto:philkaybranding@gmail.com">philkaybranding@gmail.com</a></p>
+        </div>
+      </div>
+      <div class="c-detail reveal d4">
+        <div class="c-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="10" r="3"/><path d="M12 2a8 8 0 0 0-8 8c0 5.4 8 14 8 14s8-8.6 8-14a8 8 0 0 0-8-8z"/></svg>
+        </div>
+        <div>
+          <p>Johannesburg, South Africa</p>
+          <p><a href="http://www.philkaybranding.co.za" target="_blank">www.philkaybranding.co.za</a></p>
+        </div>
+      </div>
+      <a href="https://wa.me/27730317656?text=Hi%20Phillip%2C%20I%27d%20like%20to%20enquire%20about%20branding%20services" target="_blank" class="wa-btn reveal d5">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm.029 18.88a9.903 9.903 0 0 1-4.744-1.207l-3.316.869.883-3.226A9.893 9.893 0 0 1 2.1 12.03C2.1 6.514 6.514 2.1 12.03 2.1c5.517 0 9.93 4.414 9.93 9.93S17.547 18.93 12.03 18.93l-.001-.05z"/></svg>
+        WhatsApp Phillip Now
+      </a>
+    </div>
+    <div>
+      <form class="c-form" id="quote-form">
+        <div class="f-row">
+          <div class="f-grp">
+            <label for="fname">First Name *</label>
+            <input type="text" id="fname" name="fname" placeholder="John" required>
+          </div>
+          <div class="f-grp">
+            <label for="lname">Last Name *</label>
+            <input type="text" id="lname" name="lname" placeholder="Smith" required>
+          </div>
+        </div>
+        <div class="f-row">
+          <div class="f-grp">
+            <label for="email">Email *</label>
+            <input type="email" id="email" name="email" placeholder="you@company.com" required>
+          </div>
+          <div class="f-grp">
+            <label for="phone">Phone</label>
+            <input type="tel" id="phone" name="phone" placeholder="082 000 0000">
+          </div>
+        </div>
+        <div class="f-grp">
+          <label for="company">Company Name</label>
+          <input type="text" id="company" name="company" placeholder="Your Business">
+        </div>
+        <div class="f-grp">
+          <label for="service">Service Required *</label>
+          <select id="service" name="service" required>
+            <option value="">Select a service...</option>
+            <option>T-Shirt &amp; Apparel Printing</option>
+            <option>Corporate Gifts</option>
+            <option>Promotional Items</option>
+            <option>Signage &amp; Banners</option>
+            <option>Print &amp; Marketing Materials</option>
+            <option>Brand Identity &amp; Design</option>
+            <option>Corporate Clothing &amp; Uniforms</option>
+            <option>Event &amp; Bulk Merchandise</option>
+            <option>Multiple Services</option>
+          </select>
+        </div>
+        <div class="f-grp">
+          <label for="msg">Tell Us About Your Project *</label>
+          <textarea id="msg" name="msg" placeholder="Describe what you need — quantities, colours, deadline, any specific requirements..." required></textarea>
+        </div>
+        <button type="submit" class="f-submit">
+          Send Quote Request &rarr;
+        </button>
+        <div id="form-msg"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div style="display:flex;align-items:center;gap:12px">
+        <svg width="36" height="36" viewBox="0 0 42 42" fill="none">
+          <circle cx="21" cy="21" r="21" fill="#CC1818"/>
+          <path d="M13 12h8.5a6.5 6.5 0 0 1 0 13H17v5h-4V12z" fill="white"/>
+          <path d="M17 15v7h4.5a3.5 3.5 0 0 0 0-7H17z" fill="#CC1818"/>
+        </svg>
+        <span style="font-family:var(--fh);font-weight:900;font-size:1.05rem">PHILKAY <span style="color:var(--red)">BRANDING</span></span>
+      </div>
+      <p>Your one-stop partner for T-shirt printing, corporate gifts, promotional merchandise and brand solutions in Johannesburg, South Africa.</p>
+    </div>
+    <div class="footer-col">
+      <h5>Services</h5>
+      <ul>
+        <li><a href="#services">T-Shirt Printing</a></li>
+        <li><a href="#services">Corporate Gifts</a></li>
+        <li><a href="#services">Promotional Items</a></li>
+        <li><a href="#services">Signage &amp; Banners</a></li>
+        <li><a href="#services">Brand Identity</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Company</h5>
+      <ul>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="http://www.philkaybranding.co.za" target="_blank">Our Website</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Contact</h5>
+      <ul>
+        <li><a href="tel:0730317656">073 031 7656</a></li>
+        <li><a href="tel:0110482900">011 048 2900</a></li>
+        <li><a href="mailto:philkaybranding@gmail.com">philkaybranding@gmail.com</a></li>
+        <li><a href="http://www.philkaybranding.co.za" target="_blank">philkaybranding.co.za</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2024 Philkay Branding. All rights reserved. Johannesburg, South Africa.</p>
+    <button class="admin-link" onclick="openCRM()">Admin</button>
+  </div>
+</footer>
+
+<!-- WHATSAPP FAB -->
+<a href="https://wa.me/27730317656?text=Hi%20Phillip%2C%20I%27d%20like%20to%20enquire%20about%20branding%20services" class="wa-fab" target="_blank" aria-label="WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm.029 18.88a9.903 9.903 0 0 1-4.744-1.207l-3.316.869.883-3.226A9.893 9.893 0 0 1 2.1 12.03C2.1 6.514 6.514 2.1 12.03 2.1c5.517 0 9.93 4.414 9.93 9.93S17.547 18.93 12.03 18.93l-.001-.05z"/></svg>
+</a>
+
+<!-- CRM LOGIN -->
+<div id="crm-login" style="display:none">
+  <div class="login-box">
+    <svg width="48" height="48" viewBox="0 0 42 42" fill="none" style="margin:0 auto 20px">
+      <circle cx="21" cy="21" r="21" fill="#CC1818"/>
+      <path d="M13 12h8.5a6.5 6.5 0 0 1 0 13H17v5h-4V12z" fill="white"/>
+      <path d="M17 15v7h4.5a3.5 3.5 0 0 0 0-7H17z" fill="#CC1818"/>
+    </svg>
+    <h2>CRM Login</h2>
+    <p>Enter your admin password to access the Philkay Branding CRM dashboard.</p>
+    <input type="password" id="crm-pass" placeholder="••••••••••" autocomplete="current-password">
+    <button class="login-btn" onclick="crmLogin()">Access Dashboard</button>
+    <p class="login-err" id="login-err">Incorrect password. Please try again.</p>
+    <button class="login-cancel" onclick="closeCRM()">Cancel</button>
+  </div>
+</div>
+
+<!-- CRM PANEL -->
+<div id="crm">
+  <div class="crm-sidebar">
+    <div class="crm-logo">PHILKAY <em>CRM</em></div>
+    <ul class="crm-nav">
+      <li><a class="active" onclick="showTab('dash')">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+        Dashboard
+      </a></li>
+      <li><a onclick="showTab('leads')">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        Leads
+      </a></li>
+      <li><a onclick="showTab('quotes')">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+        Quote Requests
+      </a></li>
+    </ul>
+    <button class="crm-x" onclick="closeCRMPanel()" style="width:100%;margin-top:auto">Exit CRM</button>
+  </div>
+  <div class="crm-main">
+    <div class="crm-top">
+      <h2 id="crm-section-title">Dashboard</h2>
+      <div style="display:flex;gap:10px">
+        <button class="crm-x" onclick="exportLeads()">Export CSV</button>
+        <button class="crm-x" onclick="closeCRMPanel()">✕ Close</button>
+      </div>
+    </div>
+    <!-- DASH TAB -->
+    <div id="tab-dash">
+      <div class="crm-kpis">
+        <div class="kpi"><div class="kpi-n" id="k-total">0</div><div class="kpi-l">Total Leads</div></div>
+        <div class="kpi"><div class="kpi-n" id="k-new">0</div><div class="kpi-l">New (Unread)</div></div>
+        <div class="kpi"><div class="kpi-n" id="k-cont">0</div><div class="kpi-l">Contacted</div></div>
+        <div class="kpi"><div class="kpi-n" id="k-conv">0</div><div class="kpi-l">Converted</div></div>
+      </div>
+      <div class="crm-tbl-wrap">
+        <div class="crm-tbl-top"><h3>Recent Enquiries</h3></div>
+        <div id="recent-tbl"></div>
+      </div>
+    </div>
+    <!-- LEADS TAB -->
+    <div id="tab-leads" style="display:none">
+      <div class="crm-tbl-wrap">
+        <div class="crm-tbl-top">
+          <h3>All Leads</h3>
+          <button class="clear-btn" onclick="clearLeads()">Clear All</button>
+        </div>
+        <div id="leads-tbl"></div>
+      </div>
+    </div>
+    <!-- QUOTES TAB -->
+    <div id="tab-quotes" style="display:none">
+      <div class="crm-tbl-wrap">
+        <div class="crm-tbl-top"><h3>Quote Requests</h3></div>
+        <div id="quotes-tbl"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+// ===== SCROLL PROGRESS =====
+window.addEventListener('scroll',()=>{
+  const p=document.documentElement;
+  const pct=(p.scrollTop/(p.scrollHeight-p.clientHeight))*100;
+  document.getElementById('sp').style.width=pct+'%';
+});
+
+// ===== NAVBAR =====
+const nav=document.getElementById('nav');
+window.addEventListener('scroll',()=>{
+  nav.classList.toggle('scrolled',window.scrollY>60);
+});
+
+// ===== HAMBURGER =====
+const hbg=document.getElementById('hbg');
+const mob=document.getElementById('mob-nav');
+hbg.addEventListener('click',()=>mob.classList.add('open'));
+document.getElementById('mob-close').addEventListener('click',()=>mob.classList.remove('open'));
+document.querySelectorAll('.mob-link,.mob-nav .btn-red').forEach(a=>a.addEventListener('click',()=>mob.classList.remove('open')));
+
+// ===== HERO CANVAS PARTICLES =====
+(()=>{
+  const c=document.getElementById('hero-canvas');
+  const ctx=c.getContext('2d');
+  let W,H,pts=[];
+  const resize=()=>{W=c.width=c.offsetWidth;H=c.height=c.offsetHeight;};
+  resize();
+  window.addEventListener('resize',resize);
+  const N=80;
+  for(let i=0;i<N;i++)pts.push({
+    x:Math.random()*W,y:Math.random()*H,
+    vx:(Math.random()-.5)*.4,vy:(Math.random()-.5)*.4,
+    r:Math.random()*2+.5
+  });
+  const draw=()=>{
+    ctx.clearRect(0,0,W,H);
+    pts.forEach(p=>{
+      p.x+=p.vx;p.y+=p.vy;
+      if(p.x<0||p.x>W)p.vx*=-1;
+      if(p.y<0||p.y>H)p.vy*=-1;
+      ctx.beginPath();
+      ctx.arc(p.x,p.y,p.r,0,Math.PI*2);
+      ctx.fillStyle='rgba(204,24,24,0.35)';
+      ctx.fill();
+    });
+    for(let i=0;i<pts.length;i++)for(let j=i+1;j<pts.length;j++){
+      const dx=pts[i].x-pts[j].x,dy=pts[i].y-pts[j].y;
+      const d=Math.sqrt(dx*dx+dy*dy);
+      if(d<120){
+        ctx.beginPath();
+        ctx.moveTo(pts[i].x,pts[i].y);
+        ctx.lineTo(pts[j].x,pts[j].y);
+        ctx.strokeStyle=`rgba(204,24,24,${.15*(1-d/120)})`;
+        ctx.lineWidth=.5;
+        ctx.stroke();
+      }
+    }
+    requestAnimationFrame(draw);
+  };
+  draw();
+})();
+
+// ===== SCROLL REVEAL =====
+const obs=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')});
+},{threshold:.15});
+document.querySelectorAll('.reveal,.reveal-l,.reveal-r').forEach(el=>obs.observe(el));
+
+// ===== COUNTER ANIMATION =====
+const cObs=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting&&!e.target.dataset.done){
+      e.target.dataset.done='1';
+      const target=+e.target.dataset.target;
+      const dur=1800;const step=dur/60;
+      let cur=0;
+      const t=setInterval(()=>{
+        cur=Math.min(cur+(target/step),target);
+        e.target.textContent=Math.floor(cur);
+        if(cur>=target)clearInterval(t);
+      },dur/60);
+    }
+  });
+},{threshold:.5});
+document.querySelectorAll('.counter').forEach(el=>cObs.observe(el));
+
+// ===== FORM SUBMISSION =====
+document.getElementById('quote-form').addEventListener('submit',e=>{
+  e.preventDefault();
+  const fd=new FormData(e.target);
+  const lead={
+    id:Date.now(),
+    date:new Date().toLocaleDateString('en-ZA'),
+    time:new Date().toLocaleTimeString('en-ZA',{hour:'2-digit',minute:'2-digit'}),
+    name:`${fd.get('fname')} ${fd.get('lname')}`,
+    email:fd.get('email'),
+    phone:fd.get('phone')||'—',
+    company:fd.get('company')||'—',
+    service:fd.get('service'),
+    msg:fd.get('msg'),
+    status:'new'
+  };
+  const leads=JSON.parse(localStorage.getItem('pb_leads')||'[]');
+  leads.unshift(lead);
+  localStorage.setItem('pb_leads',JSON.stringify(leads));
+  const msg=document.getElementById('form-msg');
+  msg.textContent='✓ Quote request sent! Phillip will be in touch within 24 hours.';
+  msg.className='ok';
+  msg.style.display='block';
+  e.target.reset();
+  setTimeout(()=>{msg.style.display='none';},6000);
+});
+
+// ===== CRM =====
+const CRM_PASS='philkay2024';
+
+function openCRM(){
+  document.getElementById('crm-login').style.display='flex';
+  setTimeout(()=>document.getElementById('crm-pass').focus(),100);
+}
+function crmLogin(){
+  if(document.getElementById('crm-pass').value===CRM_PASS){
+    document.getElementById('crm-login').style.display='none';
+    document.getElementById('crm').style.display='block';
+    document.body.style.overflow='hidden';
+    loadCRM();
+  }else{
+    document.getElementById('login-err').style.display='block';
+    document.getElementById('crm-pass').value='';
+  }
+}
+document.getElementById('crm-pass').addEventListener('keydown',e=>{
+  if(e.key==='Enter')crmLogin();
+});
+function closeCRM(){
+  document.getElementById('crm-login').style.display='none';
+  document.getElementById('crm-pass').value='';
+  document.getElementById('login-err').style.display='none';
+}
+function closeCRMPanel(){
+  document.getElementById('crm').style.display='none';
+  document.body.style.overflow='';
+}
+
+function getLeads(){return JSON.parse(localStorage.getItem('pb_leads')||'[]');}
+function setLeads(l){localStorage.setItem('pb_leads',JSON.stringify(l));}
+
+function statusBadge(s){
+  const m={new:'b-new',contacted:'b-cont',converted:'b-conv'};
+  return `<span class="badge ${m[s]||'b-new'}">${s||'new'}</span>`;
+}
+function statusDropdown(id,cur){
+  return `<select onchange="changeStatus(${id},this.value)" style="background:var(--s2);border:1px solid var(--border);color:var(--muted);padding:4px 8px;border-radius:4px;font-size:.78rem">
+    <option value="new"${cur==='new'?' selected':''}>New</option>
+    <option value="contacted"${cur==='contacted'?' selected':''}>Contacted</option>
+    <option value="converted"${cur==='converted'?' selected':''}>Converted</option>
+  </select>`;
+}
+function changeStatus(id,val){
+  const leads=getLeads();
+  const l=leads.find(x=>x.id===id);
+  if(l){l.status=val;setLeads(leads);loadCRM();}
+}
+
+function makeTable(leads,max){
+  if(!leads.length)return '<p class="empty-tbl">No leads yet. Quote requests will appear here.</p>';
+  const rows=(max?leads.slice(0,max):leads).map(l=>`
+    <tr>
+      <td><strong style="color:#fff;font-family:var(--fh)">${l.name}</strong><br><span style="font-size:.78rem">${l.email}</span></td>
+      <td>${l.phone}</td>
+      <td>${l.company}</td>
+      <td>${l.service}</td>
+      <td>${l.date} ${l.time}</td>
+      <td>${statusBadge(l.status)}</td>
+      <td>${statusDropdown(l.id,l.status)}</td>
+    </tr>`).join('');
+  return `<table><thead><tr><th>Contact</th><th>Phone</th><th>Company</th><th>Service</th><th>Date</th><th>Status</th><th>Update</th></tr></thead><tbody>${rows}</tbody></table>`;
+}
+
+function loadCRM(){
+  const leads=getLeads();
+  const newC=leads.filter(l=>l.status==='new').length;
+  const contC=leads.filter(l=>l.status==='contacted').length;
+  const convC=leads.filter(l=>l.status==='converted').length;
+  document.getElementById('k-total').textContent=leads.length;
+  document.getElementById('k-new').textContent=newC;
+  document.getElementById('k-cont').textContent=contC;
+  document.getElementById('k-conv').textContent=convC;
+  document.getElementById('recent-tbl').innerHTML=makeTable(leads,5);
+  document.getElementById('leads-tbl').innerHTML=makeTable(leads);
+  document.getElementById('quotes-tbl').innerHTML=makeTable(leads);
+}
+
+function showTab(t){
+  ['dash','leads','quotes'].forEach(id=>{
+    document.getElementById('tab-'+id).style.display=id===t?'block':'none';
+  });
+  document.querySelectorAll('.crm-nav a').forEach(a=>a.classList.remove('active'));
+  event.target.closest('a').classList.add('active');
+  const titles={dash:'Dashboard',leads:'All Leads',quotes:'Quote Requests'};
+  document.getElementById('crm-section-title').textContent=titles[t];
+  if(t!=='dash')loadCRM();
+}
+
+function clearLeads(){
+  if(confirm('Delete all leads? This cannot be undone.')){
+    localStorage.removeItem('pb_leads');loadCRM();
+  }
+}
+
+function exportLeads(){
+  const leads=getLeads();
+  if(!leads.length)return alert('No leads to export.');
+  const hdr='Name,Email,Phone,Company,Service,Date,Status\n';
+  const rows=leads.map(l=>`"${l.name}","${l.email}","${l.phone}","${l.company}","${l.service}","${l.date} ${l.time}","${l.status}"`).join('\n');
+  const blob=new Blob([hdr+rows],{type:'text/csv'});
+  const url=URL.createObjectURL(blob);
+  const a=document.createElement('a');
+  a.href=url;a.download='philkay-leads.csv';a.click();
+  URL.revokeObjectURL(url);
+}
+</script>
+</body>
+</html>
